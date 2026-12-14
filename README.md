@@ -1,5 +1,7 @@
 # ShoppingWithAuth
 
+[![Build](https://github.com/ninoleladze/ShoppingWithAuth/actions/workflows/build.yml/badge.svg)](https://github.com/ninoleladze/ShoppingWithAuth/actions/workflows/build.yml)
+
 A .NET 8 Web API for a shopping platform with JWT authentication, product catalog, cart management, and order processing.
 
 ## Tech Stack
